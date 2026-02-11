@@ -114,7 +114,7 @@ const projects = [
     stats:
       "Multi-Agent Systems • OCR Integration • PII Anonymization • Document Workflows • Legal/Financial/HR Document Processing",
     link: "https://github.com/dd52/factum",
-    image: null,
+    image: "/fac1.png",
   },
 ];
 
@@ -250,7 +250,8 @@ export default function Home() {
                         rel="noopener noreferrer"
                         className="text-zinc-400 hover:text-white flex items-center gap-2 transition-colors"
                       >
-                        View Repository <ExternalLink className="w-4 h-4" />
+                        View Repository (Private){" "}
+                        <ExternalLink className="w-4 h-4" />
                       </a>
                     ) : (
                       <button className="text-zinc-400 hover:text-white flex items-center gap-2 transition-colors opacity-50 cursor-not-allowed">
